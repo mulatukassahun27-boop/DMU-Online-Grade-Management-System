@@ -1,0 +1,93 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Black & Yellow Border -->
+  <circle cx="150" cy="150" r="146" fill="#facc15" stroke="#000000" stroke-width="4"/>
+  <circle cx="150" cy="150" r="114" fill="none" stroke="#000000" stroke-width="2"/>
+
+  <!-- Curved Text Paths -->
+  <path id="textPathTopRed" d="M 40, 150 A 110,110 0 1,1 260,150" fill="none" />
+  <path id="textPathBottomRed" d="M 260, 150 A 110,110 0 1,1 40,150" fill="none" />
+
+  <!-- Top Amharic Text in Red -->
+  <text font-family="'Impact', 'Arial Black', sans-serif" font-size="20" font-weight="bold" fill="#dc2626" letter-spacing="1">
+    <textPath href="#textPathTopRed" startOffset="50%" text-anchor="middle">ደብረ ማርቆስ ዩኒቨርሲቲ</textPath>
+  </text>
+
+  <!-- Bottom English Text in Red -->
+  <text font-family="'Impact', 'Arial Black', sans-serif" font-size="15" font-weight="bold" fill="#dc2626" letter-spacing="1.5">
+    <textPath href="#textPathBottomRed" startOffset="50%" text-anchor="middle">DEBRE MARKOS UNIVERSITY</textPath>
+  </text>
+
+  <!-- Side Blue Separator Dots -->
+  <circle cx="34" cy="150" r="4.5" fill="#2563eb"/>
+  <circle cx="266" cy="150" r="4.5" fill="#2563eb"/>
+
+  <!-- Inner Seal Circle -->
+  <circle cx="150" cy="150" r="112" fill="#1e3a8a"/>
+
+  <!-- Sun Rays & Yellow Sun -->
+  <circle cx="150" cy="85" r="22" fill="#facc15"/>
+  <g stroke="#facc15" stroke-width="3">
+    <line x1="150" y1="52" x2="150" y2="40"/>
+    <line x1="120" y1="65" x2="110" y2="55"/>
+    <line x1="180" y1="65" x2="190" y2="55"/>
+    <line x1="110" y1="85" x2="98" y2="85"/>
+    <line x1="190" y1="85" x2="202" y2="85"/>
+    <line x1="125" y1="105" x2="115" y2="115"/>
+    <line x1="175" y1="105" x2="185" y2="115"/>
+  </g>
+
+  <!-- Green Mountains & Stream Landscape -->
+  <path d="M 38, 180 Q 90, 85 150, 140 Q 210, 75 262, 180 Z" fill="#16a34a"/>
+  <path d="M 60, 180 Q 110, 105 150, 150 Q 190, 95 240, 180 Z" fill="#22c55e" opacity="0.85"/>
+  
+  <!-- Blue Water Stream -->
+  <path d="M 140, 150 Q 150, 170 142, 195 Q 150, 220 135, 260 L 165, 260 Q 150, 220 158, 195 Q 150, 170 160, 150 Z" fill="#0284c7"/>
+
+  <!-- Atom Symbol in Center -->
+  <g transform="translate(150, 125)">
+    <circle cx="0" cy="0" r="5" fill="#dc2626"/>
+    <ellipse cx="0" cy="0" rx="18" ry="6" fill="none" stroke="#facc15" stroke-width="2" transform="rotate(0)"/>
+    <ellipse cx="0" cy="0" rx="18" ry="6" fill="none" stroke="#facc15" stroke-width="2" transform="rotate(60)"/>
+    <ellipse cx="0" cy="0" rx="18" ry="6" fill="none" stroke="#facc15" stroke-width="2" transform="rotate(-60)"/>
+  </g>
+
+  <!-- White Arched Bridge -->
+  <path d="M 75, 170 Q 150, 142 225, 170" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <path d="M 75, 178 Q 150, 150 225, 178" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <g stroke="#ffffff" stroke-width="2">
+    <line x1="95" y1="166" x2="95" y2="175"/>
+    <line x1="120" y1="160" x2="120" y2="173"/>
+    <line x1="150" y1="156" x2="150" y2="172"/>
+    <line x1="180" y1="160" x2="180" y2="173"/>
+    <line x1="205" y1="166" x2="205" y2="175"/>
+  </g>
+
+  <!-- Left Wheat Stalk -->
+  <g stroke="#facc15" stroke-width="2.5" fill="#facc15">
+    <path d="M 52, 190 Q 65, 160 85, 140" fill="none"/>
+    <ellipse cx="60" cy="175" rx="5" ry="3" transform="rotate(-40, 60, 175)"/>
+    <ellipse cx="70" cy="162" rx="5" ry="3" transform="rotate(-40, 70, 162)"/>
+    <ellipse cx="80" cy="148" rx="5" ry="3" transform="rotate(-40, 80, 148)"/>
+  </g>
+
+  <!-- Right Gear Wheel -->
+  <g fill="#facc15">
+    <path d="M 220, 170 C 235, 150 240, 190 248, 175" stroke="#facc15" stroke-width="6" fill="none"/>
+  </g>
+
+  <!-- Large Open White Book -->
+  <g transform="translate(150, 205)">
+    <!-- Pages -->
+    <path d="M -45, -15 Q 0, -25 0, 5 Q 0, -25 45, -15 L 45, 15 Q 0, 5 0, 30 Q 0, 5 -45, 15 Z" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+    <!-- Page lines -->
+    <line x1="-35" y1="-5" x2="-8" y2="-10" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="-35" y1="5" x2="-8" y2="0" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="8" y1="-10" x2="35" y2="-5" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="8" y1="0" x2="35" y2="5" stroke="#94a3b8" stroke-width="1.5"/>
+
+    <!-- Spine Box with DMU Label -->
+    <rect x="-18" y="22" width="36" height="15" fill="#ffffff" stroke="#dc2626" stroke-width="2" rx="2"/>
+    <text x="0" y="33" font-family="Arial, sans-serif" font-size="11" font-weight="900" fill="#dc2626" text-anchor="middle">DMU</text>
+  </g>
+
+</svg>

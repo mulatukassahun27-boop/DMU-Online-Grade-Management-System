@@ -1,0 +1,23 @@
+# DMU Online Grade Management System - Security Directives
+
+# Disable Directory Browsing
+Options -Indexes
+
+# Protect Sensitive Configuration & Schema Files
+<FilesMatch "\.(sql|log|ini|md)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<Files "database.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
